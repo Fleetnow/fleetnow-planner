@@ -1,0 +1,15 @@
+{
+  "name": "fleetnow-plugins",
+  "interface": {
+    "displayName": "FleetNow"
+  },
+  "plugins": [
+    {
+      "name": "fleetnow-planner",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fleetnow-planner"
+      }
+    }
+  ]
+}
