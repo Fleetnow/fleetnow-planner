@@ -1,0 +1,18 @@
+{
+  "name": "fleetnow-booking",
+  "description": "多伦多 GTA 配送报价、确认下单、加单及改单，客户在 FleetNow Lite 自行付款。",
+  "extensions": {
+    "com.doubao": {
+      "mcpServers": {
+        "fleetnow": {
+          "displayName": {
+            "zh": "FleetNow 下单"
+          },
+          "displayDescription": {
+            "zh": "查询配送时段和报价，用户明确确认后提交真实订单或修改符合条件的订单。"
+          }
+        }
+      }
+    }
+  }
+}

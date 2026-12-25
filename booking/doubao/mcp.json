@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fleetnow": {
+      "type": "streamable-http",
+      "url": "https://api.fleetnow.ca/mcp"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fleetnow-booking",
+  "version": "1.0.0",
+  "description": "Plan and book GTA deliveries",
+  "author": {
+    "name": "FleetNow",
+    "url": "https://www.fleetnow.ca/"
+  },
+  "homepage": "https://www.fleetnow.ca/chatgpt",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FleetNow Booking",
+        "shortDescription": "Plan and book GTA deliveries",
+        "longDescription": "Check Greater Toronto Area delivery windows, prepare single or batch quotes, and review FleetNow orders. After confirmation, create real orders, add shipments to eligible pickups or update eligible addresses, times and contacts. Pay separately on FleetNow Lite. Check payment status and open shipping labels for paid orders. Requires a FleetNow account. Availability and fees depend on route and account.",
+        "developerName": "FleetNow",
+        "category": "Productivity",
+        "websiteURL": "https://www.fleetnow.ca/chatgpt",
+        "supportURL": "https://gta.fleetnow.ca/",
+        "privacyPolicyURL": "https://articles.fleetnow.ca/privacy-policy/",
+        "termsOfServiceURL": "https://articles.fleetnow.ca/terms-and-conditions/",
+        "defaultPrompt": [
+          "Check my FleetNow connection.",
+          "Preview a delivery without booking.",
+          "Which pickups can I add a package to?"
+        ],
+        "brandColor": "#03746C",
+        "composerIcon": "./assets/fleetnow.jpg",
+        "logo": "./assets/fleetnow.jpg"
+      }
+    }
+  }
+}
