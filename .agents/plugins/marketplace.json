@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "fleetnow-planner",
+      "name": "fleetnow-booking",
       "source": {
         "source": "local",
-        "path": "./plugins/fleetnow-planner"
+        "path": "./booking/chatgpt"
       }
     }
   ]
